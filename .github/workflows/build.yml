@@ -1,4 +1,8 @@
-
+      - name: Enable AndroidX
+        working-directory: project
+        run: |
+          echo "android.useAndroidX=true" >> gradle.properties
+          echo "android.enableJetifier=true" >> gradle.properties
 name: Build Android APK
 
 on:
